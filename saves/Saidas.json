@@ -1,0 +1,32 @@
+[
+  {
+    "Entrega": "1",
+    "Pedido": "435",
+    "Data": "10/08/2025",
+    "Status": "entregue"
+  },
+  {
+    "Entrega": "2",
+    "Pedido": "345",
+    "Data": "10/08/2025",
+    "Status": "a caminho"
+  },
+  {
+    "Entrega": "3",
+    "Pedido": "234",
+    "Data": "10/08/2025",
+    "Status": "entregue"
+  },
+  {
+    "Entrega": "4",
+    "Pedido": "687",
+    "Data": "10/08/2025",
+    "Status": "saiu do armazém"
+  },
+  {
+    "Entrega": "5",
+    "Pedido": "675",
+    "Data": "10/08/2025",
+    "Status": "saiu do armazém"
+  }
+]

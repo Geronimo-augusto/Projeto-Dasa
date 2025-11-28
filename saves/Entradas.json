@@ -1,0 +1,29 @@
+[
+  {
+    "Id": 1,
+    "Insumo": 123123,
+    "Quantidade": 213123,
+    "Valor_unidade": 1221.12,
+    "Lote": "dasd",
+    "Data_vencimento": "asdad",
+    "Local_armazenamento": "A-1-1"
+  },
+  {
+    "Id": 2,
+    "Insumo": 123123,
+    "Quantidade": 22,
+    "Valor_unidade": 22.0,
+    "Lote": "xxx",
+    "Data_vencimento": "xxx",
+    "Local_armazenamento": "C-1-1"
+  },
+  {
+    "Id": 3,
+    "Insumo": 123123,
+    "Quantidade": 12312,
+    "Valor_unidade": 123123.0,
+    "Lote": "fsdfsdf",
+    "Data_vencimento": "12ews",
+    "Local_armazenamento": "A-2-3"
+  }
+]
